@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trusted-companies-guide-production.up.railway.app/sitemap.xml
+
+
